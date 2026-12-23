@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boing Bonbon · Game support · 遊戲支援</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 6vh 18px;
+      background: linear-gradient(155deg,#fff5dc,#ffdfeb 52%,#e3f8ff);
+      color: #432743; font: 17px/1.65 system-ui,sans-serif;
+    }
+    main { max-width: 43rem; margin: auto; background: #fffcfa; padding: clamp(21px,5vw,50px);
+      border-radius: 32px; box-shadow: 0 8px 0 #edc9db,0 22px 48px #613c6a19; }
+    header { display: flex; align-items: center; gap: 12px; color: #85416c; font-weight: 700; }
+    header::before { content: ""; width: 23px; height: 23px; margin-right: 41px; border-radius: 100%;
+      background: radial-gradient(circle at 32% 27%,#fff 6%,#ff87a5 23%,#eb4679 82%);
+      box-shadow: 19px 0 #ffb737,38px 0 #43c7c2; }
+    h1 { font-size: clamp(29px,7vw,50px); line-height: 1.1; margin: 24px 0; letter-spacing: -.04em; }
+    h2 { font-size: 1.18rem; margin: 0; }
+    p { margin: .45em 0 1em; }
+    section + section,footer { border-top: 2px dotted #edd2db; padding-top: 19px; margin-top: 20px; }
+    a { color: #83305c; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    footer { display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: .95rem; }
+    a:focus-visible { outline: 3px solid #237479; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>Lanfy</header>
+    <h1>Boing Bonbon</h1>
+    <section>
+      <h2>Game support</h2>
+      <p>Press and hold an arrow to preview your shot. Release to launch the candy ball, or slide away to cancel.</p>
+      <p>For help, email us with your level, phone model and a short description of what happened. Progress is saved on your device. Clearing app data or uninstalling the game will erase your save.</p>
+    </section>
+    <section lang="zh-Hant">
+      <h2>蹦蹦糖果塔 · 遊戲支援</h2>
+      <p>長按箭頭可預覽路線，放開即可發射糖球。想取消時，把手指滑出箭頭再放開。</p>
+      <p>需要協助時，請在信中註明關卡、手機型號和遇到的問題。進度儲存在裝置上，清除應用程式資料或解除安裝會刪除存檔。</p>
+    </section>
+    <footer>
+      <a href="mailto:mrlanfy@gmail.com?subject=Boing%20Bonbon">mrlanfy@gmail.com</a>
+      <a href="https://sites.google.com/view/boing-bonbon-privacy">Privacy policy · <span lang="zh-Hant">隱私權政策</span></a>
+    </footer>
+  </main>
+</body>
+</html>
